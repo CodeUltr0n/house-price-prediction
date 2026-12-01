@@ -1,0 +1,48 @@
+{
+  "raw_rows": 2919,
+  "labeled_rows": 1460,
+  "best_model": {
+    "model_name": "GradientBoostingRegressor",
+    "r2": 0.8477,
+    "mae": 22865.86,
+    "rmse": 34180.71,
+    "mape_pct": 14.06
+  },
+  "benchmarks": [
+    {
+      "model_name": "LinearRegression",
+      "r2": 0.6195,
+      "mae": 34122.85,
+      "rmse": 54022.75,
+      "mape_pct": 19.78
+    },
+    {
+      "model_name": "Ridge (alpha=10)",
+      "r2": 0.6105,
+      "mae": 34763.68,
+      "rmse": 54658.29,
+      "mape_pct": 20.39
+    },
+    {
+      "model_name": "Lasso (alpha=100)",
+      "r2": 0.6177,
+      "mae": 34307.69,
+      "rmse": 54151.78,
+      "mape_pct": 20.3
+    },
+    {
+      "model_name": "RandomForestRegressor",
+      "r2": 0.8204,
+      "mae": 23049.18,
+      "rmse": 37114.95,
+      "mape_pct": 14.04
+    },
+    {
+      "model_name": "GradientBoostingRegressor",
+      "r2": 0.8477,
+      "mae": 22865.86,
+      "rmse": 34180.71,
+      "mape_pct": 14.06
+    }
+  ]
+}

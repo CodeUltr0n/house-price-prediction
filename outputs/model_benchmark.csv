@@ -1,0 +1,6 @@
+model_name,r2,mae,rmse,mape_pct
+GradientBoostingRegressor,0.8477,22865.86,34180.71,14.06
+RandomForestRegressor,0.8204,23049.18,37114.95,14.04
+LinearRegression,0.6195,34122.85,54022.75,19.78
+Lasso (alpha=100),0.6177,34307.69,54151.78,20.3
+Ridge (alpha=10),0.6105,34763.68,54658.29,20.39
